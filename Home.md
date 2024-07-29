@@ -11,7 +11,7 @@ Others offer to set up sophisticated custom rules using some languages other tha
 * [decorated-merger](https://github.com/neckaros/decorated-merger) (TypeScript Decorations)
 * [json-object-merge](https://github.com/sodaru/json-object-merge) (JSONPath)
 
-The author of this module needed something very close to the basic naïve implementation, but easily customizable by the means of standard ECMAScript. This is why `subclassable-object-merger` was created.
+The author of this module needed something very close to the basic naïve implementation, but easily customizable by the means of standard ES6. This is why `subclassable-object-merger` was created.
 
 # Installation
 ```sh
