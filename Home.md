@@ -7,6 +7,8 @@ Some of them are basically single functions with fixed logic hardly suitable for
 * [multi-merge](https://github.com/eballci/multi-merge) (something special about Boolean values)
 * [object-merger](https://github.com/jarradseers/object-merger) (concatenating arrays)
 
-Others offer to set up sophisticated rules using some languages other than plain ECMAScript:
+Others offer to set up sophisticated custom rules using some languages other than plain ECMAScript:
 * [decorated-merger](https://github.com/neckaros/decorated-merger) (TypeScript Decorations)
 * [json-object-merge](https://github.com/sodaru/json-object-merge) (JSONPath)
+
+The author of this module needed something very close to the basic naïve implementation, but easily customizable by the means of standard ECMAScript.
