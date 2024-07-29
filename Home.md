@@ -98,3 +98,4 @@ The `k` parameter is a name of the outer objects properties whose values are `a`
 This top level method copies `b`'s content into `a` by calling `add` for each of `b`'s keys. Both `a` and `b` must be plain Objects.
 
 ## Events
+ObjectMerger inherits from [EventEmitter](https://nodejs.org/api/events.html#class-eventemitter). Though never using this feature on its own, it may be used as a message box by containing processes.
