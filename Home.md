@@ -78,6 +78,8 @@ May be invoked without parameters or with a single `{override}` object.
 ### The `override` option
 When set, `override` must be an array of type names (as in `getType ()` , see below) to be forcibly overridden in case of conflict.
 
+In particular, setting `{override: ['scalar']}` will lead to `merge ({name: 'specific'}, {name: 'default'})` into `{name: 'specific'}` instead of throwing an error.
+
 # Internals
 ## Instance properties
 The only property is named `sum`: this is the object mapping type names (see `getType` below) to corresponding type specific adding functions. Simply put:
