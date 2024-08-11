@@ -76,20 +76,21 @@ om.merge (t1, t2) /* result:
 May be invoked without parameters or with a single `{override}` object. 
 
 ### The `override` option
-When set, `override` must be an array of type names (as in `getType ()` , see below) to be forcibly overridden in case of conflict.
+When set, `override` must be an array of type names (see `getType ()` below) to be forcibly overridden in case of conflict.
 
 In particular, setting `{override: ['scalar']}` will lead to `merge ({name: 'specific'}, {name: 'default'})` into `{name: 'specific'}` instead of throwing an error.
 
 # Internals
 ## Instance properties
-The only property is named `sum`: this is the object mapping type names (see `getType` below) to corresponding type specific adding functions. Simply put:
+The only property is `sum`: the object mapping type names to corresponding type specific adding functions. Simply put:
 ```js
 this.sum = {
   array: (a, b) => a.concat (b),
   object: (a, b) => this.merge (a, b),			
-  scalar: (a, b) => a // but complains unless a != b
+  scalar: (a, b) => a === b ? a : throw Error ()
 }
 ```
+With the `override` option, `a => a` is set for types listed there.
 
 ## Methods
 ### getType (a)
