@@ -21,7 +21,13 @@ npm install subclassable-object-merger
 # Usage
 ```js
 const {ObjectMerger} = require ('subclassable-object-merger')
-const om = new ObjectMerger ()
+const om = new ObjectMerger (
+//{override: [
+//  'scalar',
+//  'array',
+//  'object',
+//]}
+)
 
 const t1 = {
 	name: 'users',
