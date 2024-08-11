@@ -72,6 +72,11 @@ om.merge (t1, t2) /* result:
 })
 */
 ```
+## Constructor
+May be invoked without parameters or with a single `{override}` object. 
+
+### The `override` option
+When set, `override` must be an array of type names (as in `getType ()` , see below) to be forcibly overridden in case of conflict.
 
 # Internals
 ## Instance properties
@@ -83,8 +88,6 @@ this.sum = {
   scalar: (a, b) => a // but complains unless a != b
 }
 ```
-## Constructor
-Takes no parameters, just fills in `this.sum`. Inheriting classes may add some options, extend the set of types etc.
 
 ## Methods
 ### getType (a)
