@@ -90,7 +90,7 @@ this.sum = {
   scalar: (a, b) => a === b ? a : throw Error ()
 }
 ```
-With the `override` option, `a => a` is set for types listed there.
+With the `override` option, `a => a` is set for types listed therein.
 
 ## Methods
 ### getType (a)
